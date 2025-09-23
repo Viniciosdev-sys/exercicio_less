@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+body {
+  background-color: #000000;
+  color: #ffc65d;
+}
+.container {
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+@media (max-width: 767px) {
+  .container {
+    max-width: 70%;
+  }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .container {
+    max-width: 80%;
+  }
+}
+li {
+  list-style: none;
+}
+header {
+  padding: 80px;
+}
+header .profile-avatar {
+  width: 20%;
+  display: block;
+  margin: 0 auto 24px;
+  border-radius: 50%;
+}
+.profile-bio {
+  text-align: center;
+  padding: 20px;
+}
+.profile-bio-name {
+  font-size: 45px;
+  margin-bottom: 12px;
+}
+.profile-bio-subtitle {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+.profile-bio-description {
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  opacity: 0.9;
+}
+.social-links {
+  display: flex;
+  justify-content: space-between;
+  max-width: 30%;
+  margin: 0 auto;
+}
+.social-links img {
+  transition: all ease 0.3s;
+}
+.social-links img:hover {
+  transform: scale(1.9);
+}
+.projects-list {
+  margin-top: 35px;
+}
+.projects-list-item a {
+  text-decoration: none;
+  background-color: #5e956b;
+  display: block;
+  padding: 20px 25px;
+  margin-bottom: 18px;
+  text-align: center;
+  color: #ffc65d;
+  font-weight: bold;
+  border-radius: 30px;
+  border: 3px solid #5e956b;
+  transition: all ease 0.5s;
+}
+.projects-list-item a:hover {
+  color: #5e956b;
+  background-color: transparent;
+}
