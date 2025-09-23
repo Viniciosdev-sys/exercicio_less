@@ -43,15 +43,15 @@ header .profile-avatar {
   text-align: center;
   padding: 20px;
 }
-.profile-bio-name {
+.profile-name {
   font-size: 45px;
   margin-bottom: 12px;
 }
-.profile-bio-subtitle {
+.profile-subtitle {
   font-size: 20px;
   margin-bottom: 12px;
 }
-.profile-bio-description {
+.profile-description {
   font-size: 15px;
   font-family: Arial, Helvetica, sans-serif;
   opacity: 0.9;
